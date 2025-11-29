@@ -103,7 +103,7 @@ export default function App() {
 
   return (
     <>
-      <h1>Daro Task Manager CRUD</h1>
+      <h1>Dela Cruz Task Manager CRUD</h1>
 
       {/* ADD TASK FORM */}
       <form onSubmit={CreateTask}>
